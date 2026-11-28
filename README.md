@@ -1,60 +1,37 @@
 # Reps
 
-A minimalist replacement for tracking gym workouts in Apple Notes.
-
-A product by Levo Studio.
+Reps is a minimal iOS workout tracker that replaces a gym log in Apple Notes. A product by Levo Studio.
 
 ## Features
 
-- Routines with a freely-editable list of exercises
-- Per-set logging (weight + reps, or reps-only) through inline numeric entry
-- Only the best weight/reps per exercise carries over as a baseline — no history, no stats, no streaks
-- Automatic rest timer with a Lock Screen Live Activity and an in-app focused rest view
-- End-of-workout summary card you can save to Photos
-- Siri Shortcuts / Action Button deep-links per routine
-- Fully local (SwiftData) — no account, no backend, no cloud sync
+- Routines with an editable list of exercises
+- Per-set logging of weight and reps, or reps only, with inline number entry
+- Logged sets stay with the routine for the next session. There is no dated workout history, no stats and no streaks.
+- Marking a set done starts a rest timer, shown as a pinned bar in the app and as a Live Activity on the Lock Screen
+- A chime when the rest is over, also with the app in the background
+- End-of-workout summary card that you can save to Photos
+- App Shortcuts that open a specific routine
+- Home Screen widget. The medium size lists up to three routines and opens one with a tap.
+
+## Privacy
+
+Reps has no account, no backend and no network code. Routines are stored on the device with SwiftData. Routine names are shared with the widget through an App Group on the same device. Saving the summary card asks for add-only access to Photos.
 
 ## Requirements
 
-- iOS 17.0+
-- Xcode 26+ (uses an Icon Composer `.icon` app icon and modern SwiftData)
-- Apple frameworks only — no external dependencies
+- iOS 17.0 or later
+- Xcode 26 or later (the app icon is an Icon Composer `.icon` file)
+- Apple frameworks only, no third-party dependencies
 
-## Setup
+## Build
 
 1. Clone the repository.
 2. Open `Reps.xcodeproj` in Xcode.
-3. Select an iOS 17+ simulator or a connected device.
-4. Build & run.
+3. Select the `Reps` scheme and an iOS 17 simulator or a device.
+4. Build and run.
 
-### Live Activities (manual step)
-
-The Lock Screen rest-timer Live Activity requires a Widget Extension target, which does not exist in the checked-in project yet. To enable it:
-
-1. In Xcode, go to **File ▸ New ▸ Target ▸ Widget Extension**.
-2. Name it `RepsWidget` and enable **Include Live Activity**.
-3. Delete the template's generated Swift files.
-4. Add the source files from the repo's `RepsWidget/` folder to the new target.
-5. Add `Reps/Activities/RestActivityAttributes.swift` to the widget target's membership (it is shared between the app and the widget).
-
-A custom rest-complete sound requires adding an audio file named `RestComplete.caf` to the app target's resources. Without it, iOS uses the default tone.
-
-## Project Structure
-
-```
-Reps/
-  Models/       SwiftData Routine & Exercise, in-memory WorkoutSession,
-                exercise catalog, seeder, and model container
-  Views/        All SwiftUI screens
-  Intents/      App Intents / Shortcuts deep-links
-  Activities/   Shared Live Activity attributes
-  Timer/        Rest timer controller
-  Theme/        Design tokens
-RepsWidget/     Live Activity widget sources (added to a manually-created target)
-```
+The project has two targets: the `Reps` app and the `RepsWidgetExtension` widget extension. See [docs/architecture.md](docs/architecture.md) for the folder layout and signing notes.
 
 ## License
 
-Reps is **source-available** software — it is not open source. © Levo Studio.
-
-Viewing and personal, non-commercial use only. Modification, redistribution, sublicensing, and commercial use are not permitted. See [LICENSE](LICENSE) for the full terms.
+Reps is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is not open source. You may use, change and share it for noncommercial purposes. Commercial use is not permitted. © Levo Studio.
