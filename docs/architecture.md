@@ -27,9 +27,9 @@ Reps/
   Views/        SwiftUI screens
   RestComplete.caf   Rest-over chime
   PrivacyInfo.xcprivacy   Privacy manifest of the app
-RepsWidget/     Widget extension: Live Activity, Home Screen widget and its
-                own copy of the Live Activity attributes and its
-                own privacy manifest
+RepsWidget/     Widget extension: Live Activity, Home Screen widget, its own
+                copy of the Live Activity attributes and its own
+                privacy manifest
 Config/Info.plist   Extra Info.plist keys for the app (background audio)
 ```
 
