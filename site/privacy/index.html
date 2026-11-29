@@ -6,61 +6,65 @@
 <title>Privacy — Reps</title>
 <meta name="description" content="Reps stores everything on your iPhone. No account, no sync, no tracking.">
 <meta name="referrer" content="no-referrer">
-<style>:root{color-scheme:light dark;--bg:#fafafa;--fg:#0e0e10;--muted:#545451;--line:rgba(0,0,0,.12);--acc:#0a6640}
-@media (prefers-color-scheme:dark){:root{--bg:#070708;--fg:#fff;--muted:#a3a39f;--line:#232325;--acc:#5be38b}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:40px 24px 96px}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-bottom:40px}
-header a{font-weight:600;color:var(--fg);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{font-weight:400;color:var(--muted);padding:8px 0}
-a{color:var(--acc)}a:hover{opacity:.75}
-h1{margin:0 0 12px;font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:600;letter-spacing:-.02em}
-h2{margin:40px 0 8px;font-size:20px;line-height:1.4}
-p{margin:0 0 16px}.muted{color:var(--muted)}.pre{white-space:pre-line}
-dl{margin:24px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
-dt{color:var(--muted)}dd{margin:0;font-weight:600;color:var(--acc)}
-footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}</style>
+<style>:root{color-scheme:light dark;--bg:#ffffff;--text:#3a3a3c;--strong:#111113;--muted:#6b6b70;--line:#e4e4e7;--link:#1f5fbf}
+@media (prefers-color-scheme:dark){:root{--bg:#141516;--text:#b9b9bb;--strong:#ededee;--muted:#8d8d92;--line:#2a2c2e;--link:#7fb0ea}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.75 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+@media (min-width:720px){body{font-size:1.125rem}}
+header{padding:56px 20px 0;text-align:center}
+.title{font:700 1.75rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em;color:var(--strong);text-decoration:none}
+.tagline{display:block;margin-top:12px;font:.8125rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted)}
+main{max-width:calc(44rem + 40px);margin:0 auto;padding:56px 20px 0}
+h1,h2{color:var(--strong);line-height:1.3;text-wrap:balance}
+h1{margin:0 0 12px;font-size:clamp(1.75rem,1.2rem + 2.4vw,2.25rem);letter-spacing:-.02em}
+h2{margin:2.75rem 0 .5rem;font-size:1.25rem;scroll-margin-top:16px}
+p{margin:0 0 1rem}.muted{color:var(--muted)}.pre{white-space:pre-line}
+a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.toc{margin:24px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);list-style:none;font-size:.9375rem;columns:2 14rem}
+.toc a{color:var(--text);text-decoration:none;display:inline-block;padding:3px 0}.toc a:hover{color:var(--strong);text-decoration:underline}
+dl{margin:1rem 0 0}dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--text)}dd{margin:0;color:var(--strong);font-weight:600}
+footer{max-width:calc(44rem + 40px);margin:72px auto 0;padding:24px 20px 48px;border-top:1px solid var(--line);text-align:center;font-size:.875rem;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-bottom:8px}footer a{color:var(--muted);display:inline-block;padding:6px 0}footer a:hover{color:var(--strong)}</style>
 </head>
 <body>
-<div class="wrap">
-<header><a href="/">Reps</a><nav aria-label="Pages"><a href="/privacy/">Privacy</a><a href="/impressum/">Impressum</a></nav></header>
+<header><a class="title" href="/">Reps</a><span class="tagline">Minimal gym &amp; lift tracker</span></header>
 <main>
 <h1>Privacy policy. It is short.</h1>
 <p class="muted">Updated 29 Nov 2026. Reps stores everything on your iPhone. There is no account, nothing is synced, and nothing is sent anywhere. This page explains what that means in practice.</p>
 <h2>The short version</h2>
 <dl><div><dt>Data the app sends to Levo Studio</dt><dd>None</dd></div><div><dt>Account or sign-up</dt><dd>None</dd></div><div><dt>Cloud sync or backup servers</dt><dd>None</dd></div><div><dt>Analytics, tracking, ads</dt><dd>None</dd></div><div><dt>Third-party SDKs</dt><dd>None</dd></div><div><dt>Where your workouts live</dt><dd>Your device</dd></div></dl>
-<h2>What Reps stores</h2>
+<ul class="toc"><li><a href="#what-reps-stores">What Reps stores</a></li><li><a href="#no-account-no-sync">No account, no sync</a></li><li><a href="#no-analytics-or-tracking">No analytics or tracking</a></li><li><a href="#rest-timer-widget-and-siri">Rest timer, widget and Siri</a></li><li><a href="#photos">Photos</a></li><li><a href="#deleting-your-data">Deleting your data</a></li><li><a href="#the-app-store">The App Store</a></li><li><a href="#this-website">This website</a></li><li><a href="#contacting-levo-studio">Contacting Levo Studio</a></li><li><a href="#your-rights">Your rights</a></li><li><a href="#check-it-yourself">Check it yourself</a></li><li><a href="#controller">Controller</a></li><li><a href="#changes-and-contact">Changes and contact</a></li></ul>
+<h2 id="what-reps-stores">What Reps stores</h2>
 <p>Your routines, exercises, and the weight and reps of each set. This is written to on-device SwiftData storage on your iPhone and never leaves it. Levo Studio cannot see it, because there is nowhere for it to be sent.</p>
-<h2>No account, no sync</h2>
+<h2 id="no-account-no-sync">No account, no sync</h2>
 <p>There is no sign-up, no login, and no cloud sync. Reps does not create a profile or an identifier for you, and it does not talk to a Levo Studio server at any point.</p>
-<h2>No analytics or tracking</h2>
+<h2 id="no-analytics-or-tracking">No analytics or tracking</h2>
 <p>The app contains no analytics SDK, no crash-reporting SDK, no advertising, and no third-party trackers. Nothing counts your workouts or your sessions.</p>
-<h2>Rest timer, widget and Siri</h2>
+<h2 id="rest-timer-widget-and-siri">Rest timer, widget and Siri</h2>
 <p>The Lock Screen Live Activity, the Home Screen widget and Siri Shortcuts are handled by iOS on your device. They read your local data to show a timer or start a routine; nothing is transmitted.</p>
-<h2>Photos</h2>
+<h2 id="photos">Photos</h2>
 <p>If you save a session summary card, Reps asks iOS for permission to write that one image to your photo library. It does not read your library, and the card is only shared if you share it.</p>
-<h2>Deleting your data</h2>
+<h2 id="deleting-your-data">Deleting your data</h2>
 <p>Delete a routine inside the app, or delete the app itself. In either case the data is gone from your device, and there is no copy anywhere else to request or erase.</p>
-<h2>The App Store</h2>
+<h2 id="the-app-store">The App Store</h2>
 <p>Downloads and any device backups you have enabled are handled by Apple under Apple's own terms. Reps is published through Marc Jörg Panse's developer account. Apple provides that account with aggregated sales figures, App Store ratings and reviews, and crash reports from users who agreed to share them with developers. Levo Studio receives no personal data from Apple.</p>
-<h2>This website</h2>
+<h2 id="this-website">This website</h2>
 <p>No cookies, no analytics, no tracking scripts. The site is served as static pages from the app's public repository through GitHub Pages, a service of GitHub, Inc. (San Francisco, USA). To deliver the pages and keep them secure, GitHub processes technically necessary access data (IP address, time, requested page, browser). GitHub is certified under the EU-U.S. Data Privacy Framework. The legal basis is Art. 6(1)(f) GDPR. DNS is provided by DNScale OÜ (Tallinn, Estonia). None of this is linked to your use of the app.</p>
-<h2>Contacting Levo Studio</h2>
+<h2 id="contacting-levo-studio">Contacting Levo Studio</h2>
 <p>If you contact Levo Studio by email or phone, the data you send (for example your name, email address, phone number and the content of your message) is processed to answer your request. The legal basis is Art. 6(1)(b) GDPR if your request concerns a contract or steps before one, otherwise Art. 6(1)(f) GDPR. The data is deleted once it is no longer needed, unless legal retention duties apply.</p>
-<h2>Your rights</h2>
+<h2 id="your-rights">Your rights</h2>
 <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and to object. Because Levo Studio processes no personal data from the app, a request will usually concern this website's access data or messages you have sent to Levo Studio. You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR).</p>
-<h2>Check it yourself</h2>
+<h2 id="check-it-yourself">Check it yourself</h2>
 <p>The source code of the app and of this website is on GitHub, in one repository. The app is source-available under the PolyForm Noncommercial License. You do not have to take our word for any of the above.</p>
 <p><a href="https://github.com/Levo-Studio/reps">levo-studio/reps</a></p>
-<h2>Controller</h2>
+<h2 id="controller">Controller</h2>
 <p class="pre">Julius Grimm (Levo Studio)
 Europaplatz 2/1, 72072 Tübingen, Germany
 <a href="mailto:hello@levo-studio.com">hello@levo-studio.com</a></p>
-<h2>Changes and contact</h2>
+<h2 id="changes-and-contact">Changes and contact</h2>
 <p>If this policy changes, the date at the top changes with it and the edit is visible in the repository. Questions go to Levo Studio at the address above.</p>
 </main>
-<footer>© 2026 Julius Grimm (Levo Studio)</footer>
-</div>
+<footer><nav aria-label="Pages"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/impressum/">Impressum</a></nav>© 2026 Julius Grimm (Levo Studio)</footer>
 </body>
 </html>
