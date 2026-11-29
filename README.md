@@ -36,6 +36,10 @@ Reps has no account, no backend and no network code. Routines are stored on the 
 
 The project has two targets: the `Reps` app and the `RepsWidgetExtension` widget extension. See [docs/architecture.md](docs/architecture.md) for the folder layout and signing notes.
 
+## Website
+
+The website at [reps.levo-studio.com](https://reps.levo-studio.com) lives in `site/`: static pages with no build step and no scripts. Every push to `main` that changes `site/` publishes it through GitHub Pages (`.github/workflows/pages.yml`).
+
 ## License
 
 Reps is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is not open source. You may use, change and share it for noncommercial purposes. Commercial use is not permitted. © Julius Grimm (Levo Studio).
