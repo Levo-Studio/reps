@@ -2,7 +2,7 @@
 
 Reps is a minimal iOS workout tracker that replaces a gym log in Apple Notes. A product by Levo Studio.
 
-Reps is available on the [App Store](https://apps.apple.com/app/id6799562219).
+Reps is available on the [App Store](https://apps.apple.com/app/id6799562219). Reps is developed by Julius Grimm (Levo Studio) and published on the App Store through Marc Jörg Panse's developer account.
 
 ## Features
 
