@@ -2,9 +2,9 @@
 //  RestActivityAttributes.swift
 //  Reps
 //
-//  Shared between the app and the widget extension. When you create the
-//  Widget Extension target, add this file to its target membership so both
-//  sides compile against the same ActivityAttributes definition.
+//  The rest-timer Live Activity attributes, app copy. The widget extension
+//  has its own copy (RepsWidget/RestActivityAttributes.swift). ActivityKit
+//  matches the two by name, so keep both copies identical.
 //
 
 import ActivityKit

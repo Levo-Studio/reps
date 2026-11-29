@@ -6,8 +6,9 @@
 import SwiftUI
 import SwiftData
 
-/// Hosts the navigation stack: routines overview → active routine. Also seeds
-/// starter data and handles deep-link intents that open a specific routine.
+/// Hosts the navigation stack: routines overview → active routine. Also opens a
+/// routine requested by an App Intent or a widget deep link, and publishes the
+/// routine names to the widget.
 struct RootView: View {
     @Environment(\.modelContext) private var context
     @Environment(RestTimerController.self) private var timer
