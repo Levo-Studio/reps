@@ -36,4 +36,4 @@ The project has two targets: the `Reps` app and the `RepsWidgetExtension` widget
 
 ## License
 
-Reps is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is not open source. You may use, change and share it for noncommercial purposes. Commercial use is not permitted. © Levo Studio.
+Reps is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is not open source. You may use, change and share it for noncommercial purposes. Commercial use is not permitted. © Julius Grimm (Levo Studio).
