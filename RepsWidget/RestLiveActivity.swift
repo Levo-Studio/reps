@@ -3,9 +3,9 @@
 //  RepsWidget
 //
 //  Lock Screen / Dynamic Island presentation for the rest-timer Live Activity.
-//  This file references the shared `RestActivityAttributes` (defined in the app
-//  target and added to this extension's target membership) — it does not
-//  redefine it.
+//  It uses the extension's own copy of `RestActivityAttributes`
+//  (RepsWidget/RestActivityAttributes.swift), which must stay identical to the
+//  app's copy in Reps/Activities.
 //
 
 import ActivityKit
