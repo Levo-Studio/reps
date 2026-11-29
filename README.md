@@ -17,7 +17,7 @@ Reps is available on the [App Store](https://apps.apple.com/app/id6799562219). R
 
 ## Privacy
 
-Reps has no account, no backend and no network code. Routines are stored on the device with SwiftData. Routine names are shared with the widget through an App Group on the same device. Saving the summary card asks for add-only access to Photos.
+Reps has no account, no backend and no network code. Routines are stored on the device with SwiftData. Routine names are shared with the widget through an App Group on the same device. Saving the summary card asks for add-only access to Photos. The app and the widget each ship a privacy manifest (`PrivacyInfo.xcprivacy`).
 
 ## Requirements
 
