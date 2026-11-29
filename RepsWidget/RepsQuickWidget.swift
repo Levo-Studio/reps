@@ -2,9 +2,10 @@
 //  RepsQuickWidget.swift
 //  RepsWidget
 //
-//  A minimal Home Screen widget. Small/medium show the Reps mark; the large
-//  family also lists up to three routines on the right (read from the shared
-//  App Group the app publishes to). Tapping the widget opens the app.
+//  A minimal Home Screen widget. The small size shows the Reps mark and name;
+//  the medium size also lists up to three routines on the right (read from the
+//  shared App Group the app publishes to). Tapping a routine opens it, tapping
+//  anywhere else opens the app.
 //
 
 import WidgetKit
@@ -151,7 +152,7 @@ private struct RepsQuickWidgetView: View {
 
 // MARK: - Widget
 
-/// A Home Screen widget that opens Reps; the large size also lists routines.
+/// A Home Screen widget that opens Reps; the medium size also lists routines.
 struct RepsQuickWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "RepsQuickWidget", provider: RepsProvider()) { entry in
