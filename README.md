@@ -42,4 +42,4 @@ The website at [reps.levo-studio.com](https://reps.levo-studio.com) lives in `si
 
 ## License
 
-Reps is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is not open source. You may use, change and share it for noncommercial purposes. Commercial use is not permitted. © Julius Grimm (Levo Studio).
+Reps is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is not open source. You may use, change and share it for noncommercial purposes. Commercial use is not permitted. © 2027 Julius Grimm (Levo Studio).
